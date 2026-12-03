@@ -7,7 +7,4 @@
   "extends": [
     "config:best-practices"
   ]
-  "ignorePaths": {
-    ".github/workflows/test-and-publish.yml"
-  }
 }
